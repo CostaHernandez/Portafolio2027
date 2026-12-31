@@ -55,15 +55,6 @@ window.DATOS = {
    "video": ""
   },
   {
-   "id": "i7",
-   "sec": "soporte",
-   "titulo": "Proyecto de soporte",
-   "desc": "",
-   "img": "img/p4.webp",
-   "url": "https://costahernandez.github.io/Proyecto-de-soporte/",
-   "video": ""
-  },
-  {
    "id": "i8",
    "sec": "soporte",
    "titulo": "Diagnóstico",
