@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Desarrollador web | Diego Sandi Hernández</title>
+<meta name="description" content="Portafolio de Diego Sandi Hernández, técnico en desarrollo web en Costa Rica: proyectos, certificados y contacto.">
+<link rel="icon" href="img/perfil.webp">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><a class="logo" href="index.html">&lt;Diego/&gt;</a><button id="menu" aria-expanded="false" aria-controls="nav">Menú</button><nav id="nav"><a href="index.html" class=activo aria-current=page>Inicio</a><a href="proyectos.html">Proyectos web</a><a href="https://www.behance.net/diegosh" target="_blank" rel="noopener">Diseño</a><a href="soporte.html">Soporte TI</a><a href="titulos.html">Títulos</a><a href="index.html#contacto">Contacto</a></nav><button id="tema">Tema claro</button></header>
+<main><section id="inicio" class="hero">
+  <div>
+    <h1>Diego Sandi Hernández</h1>
+    <p class="lead">Técnico en desarrollo web en Costa Rica. Construyo sitios con HTML, CSS y JavaScript, y doy soporte TI.</p>
+    <p>Estoy buscando empleo.</p>
+    <div class="acciones"><a class="btn" href="#explorar">Explorar mi trabajo</a><a class="btn linea" href="pdf/mi-cv.pdf" download>Descargar CV</a></div>
+    <p class="redes"><a href="https://github.com/CostaHernandez" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/diego-e-hernadez-2159532b8/" target="_blank" rel="noopener">LinkedIn</a><a href="https://codepen.io/Diego-Hernandez-the-flexboxer" target="_blank" rel="noopener">CodePen</a><a href="https://www.behance.net/diegosh" target="_blank" rel="noopener">Behance</a></p>
+  </div>
+  <img class="avatar" src="img/perfil.webp" alt="Ilustración de Diego frente a su computadora" width="900" height="900">
+</section><section id="explorar"><h2>Recorra mi trabajo</h2><p>Cuatro paradas, en este orden.</p><ol class="camino"><li><a href="proyectos.html"><img src="img/p17.webp" alt="" loading="lazy"><div><h3>Proyectos web</h3><p>Sitios, interfaces y juegos que puede abrir y probar.</p><span class="btn linea">Entrar</span></div></a></li><li><a href="https://www.behance.net/diegosh" target="_blank" rel="noopener"><img src="img/d1.png" alt="" loading="lazy"><div><h3>Diseño</h3><p>Vea mis trabajos de diseño en Behance.</p><span class="btn linea">Entrar</span></div></a></li><li><a href="soporte.html"><img src="img/p4.webp" alt="" loading="lazy"><div><h3>Soporte técnico</h3><p>Proyectos y certificados sobre equipos, redes y seguridad.</p><span class="btn linea">Entrar</span></div></a></li><li><a href="titulos.html"><img src="img/t2.webp" alt="" loading="lazy"><div><h3>Títulos y certificados</h3><p>Mi formación, con cada documento ampliable.</p><span class="btn linea">Entrar</span></div></a></li></ol></section><section id="sobre" class="sobre">
+  
+  <div>
+    <h2>Sobre mí</h2>
+    <p>Soy un profesional proactivo y dedicado, actualmente enfocado en mis estudios de ciberseguridad y con una sólida base en el desarrollo web. Desde 2022 hasta la actualidad (con proyección hacia 2027), he participado activamente en diversos proyectos y experiencias de mejora continua que me han permitido dominar múltiples lenguajes de programación, tecnologías emergentes y principios clave para la protección de sistemas y aplicaciones.</p>
+    <p>Me apasiona el aprendizaje constante y tengo la capacidad de adaptarme rápidamente a nuevos desafíos, lo que me permite abordar proyectos complejos con confianza, criterio analítico y eficiencia. Me considero una persona responsable y comprometida con los objetivos del equipo; mi enfoque colaborativo facilita no solo el trabajo conjunto, sino también la construcción de relaciones sólidas y de confianza con colegas y clientes.</p>
+    <p>Gracias por visitar mi portafolio. Aquí podrás explorar los proyectos en los que he trabajado, donde combino desarrollo funcional, innovación y un enfoque orientado a la seguridad. Estoy siempre abierto a nuevos retos, ideas y retroalimentación que impulsen mi crecimiento profesional.</p>
+    <ul class="chips"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Soporte TI</li><li>Linux básico</li><li>Ciberseguridad básica</li><li>Photoshop</li><li>Illustrator</li></ul>
+  </div>
+</section><section id="contacto">
+  <h2>Hablemos</h2>
+  <form id="form" action="https://formspree.io/f/mjkbbgew" method="POST">
+    <label>Nombre<input name="name" autocomplete="name" required></label>
+    <label>Correo<input type="email" name="email" autocomplete="email" required></label>
+    <label>Teléfono (opcional)<input type="tel" name="mobile" autocomplete="tel"></label>
+    <label>Asunto<input name="subject"></label>
+    <label class="ancho">Mensaje<textarea name="message" rows="6" required></textarea></label>
+    <button class="btn">Enviar mensaje</button>
+    <p id="estado" class="ancho" role="status"></p>
+  </form>
+</section></main>
+<footer>© <span id="anio"></span> Diego Sandi Hernández · <a href="#">Volver arriba</a></footer>
+<dialog id="visor"><form method="dialog"><button class="btn">Cerrar</button></form><img alt=""><p></p></dialog>
+<script src="js/datos.js"></script><script src="js/main.js"></script><script src="js/admin.js"></script></body></html>
