@@ -55,15 +55,6 @@ window.DATOS = {
    "video": ""
   },
   {
-   "id": "i6",
-   "sec": "soporte",
-   "titulo": "Sitio de inglés técnico",
-   "desc": "",
-   "img": "img/p1.webp",
-   "url": "https://costahernandez.github.io/proyecto_inglesweb/",
-   "video": ""
-  },
-  {
    "id": "i7",
    "sec": "soporte",
    "titulo": "Proyecto de soporte",
