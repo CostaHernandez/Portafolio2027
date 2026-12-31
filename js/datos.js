@@ -494,6 +494,15 @@ window.DATOS = {
    "img": "img/c6.webp",
    "url": "",
    "video": ""
+  },
+  {
+   "id": "i1798675904545",
+   "sec": "web",
+   "titulo": "October Treasure DISCOVER YOUR TREASURE",
+   "desc": "Pagina Web de Ventas",
+   "url": "https://diegocodeflex.pythonanywhere.com/",
+   "img": "img/u-1798675902572.jpg",
+   "video": ""
   }
  ]
 };
