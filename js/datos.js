@@ -55,15 +55,6 @@ window.DATOS = {
    "video": ""
   },
   {
-   "id": "i8",
-   "sec": "soporte",
-   "titulo": "Diagnóstico",
-   "desc": "",
-   "img": "img/p2.webp",
-   "url": "https://costahernandez.github.io/Diegnostico/",
-   "video": ""
-  },
-  {
    "id": "i9",
    "sec": "web",
    "titulo": "Hamburguesería",
