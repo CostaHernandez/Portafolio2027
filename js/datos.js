@@ -503,6 +503,15 @@ window.DATOS = {
    "url": "https://diegocodeflex.pythonanywhere.com/",
    "img": "img/u-1798675902572.jpg",
    "video": ""
+  },
+  {
+   "id": "i1798678481791",
+   "sec": "web",
+   "titulo": "Rover Explorador",
+   "desc": "Usá un usuario de EMQX Cloud (o HiveMQ) que solo pueda suscribirse (ACL: Subscribe). Las credenciales no están en el código de la página: se escriben aquí y, si querés, se guardan solo en este navegador.",
+   "url": "https://rovercenfotec.netlify.app/",
+   "img": "img/u-1798678479808.jpg",
+   "video": ""
   }
  ]
 };
